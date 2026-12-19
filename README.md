@@ -82,3 +82,29 @@ To be updated.
 - Apply programming and data analysis to security
 - Document real-world technical learning experiences
 - Build a professional cybersecurity portfolio
+
+---
+
+## 🎥 Technical Project Presentations
+
+### 🛡️ Cybersecurity
+
+**End-to-End Security Investigation | TripleTen**
+
+Final cybersecurity project involving an end-to-end security investigation.
+
+[▶ Watch Project Presentation](https://youtu.be/Jes9yzhUnEE?si=ofIrjnYqNwhC8Cjc)
+
+### 🎓 Academic Projects | Universidad Nacional de Colombia
+
+**Big Data & Machine Learning | Module 3**
+
+[▶ Watch Presentation](https://youtu.be/ozLxFYT9iI4?si=Jh1SdKTNsHNZCp5Z)
+
+**Machine Learning | Module 2**
+
+[▶ Watch Presentation](https://youtu.be/0EZQbrUc9oE?si=R1aHQeCu-VWGJX2_)
+
+**Data Analysis with Python**
+
+[▶ Watch Presentation](https://youtu.be/gUBou1NXfjM?si=GRzNlDqZ-x7cs3Fs)
