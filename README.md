@@ -6,12 +6,10 @@
 
 **Cybersecurity Portfolio | Hands-on Labs | Technical Investigations**
 
-<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-0078D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/STATUS-CONTINUOUS_LEARNING-00BFFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-0078D4?style=for-the-badge" alt="Cybersecurity"/>
+<img src="https://img.shields.io/badge/STATUS-CONTINUOUS_LEARNING-00BFFF?style=for-the-badge" alt="Continuous Learning"/>
 
 </div>
-
----
 
 ---
 
@@ -72,7 +70,7 @@ Practical cybersecurity investigation developed as part of my technical training
 
 Academic project exploring customer churn prediction using classification techniques and data analysis.
 
-[![View Repository](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/AlexanderCorredor89/Bank-Customer-Churn-Prediction)
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/AlexanderCorredor89/Bank-Customer-Churn-Prediction)
 
 ---
 
@@ -116,6 +114,60 @@ Currently developing practical experience with:
 - [ ] Security Operations
 - [ ] Threat Hunting
 - [ ] Penetration Testing
+
+---
+
+## 🎓 Education & Professional Development
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="40%">
+
+<img src="universidad-nacional-de-colombia-logo-png_seeklogo-145761.png" width="200" alt="Universidad Nacional de Colombia">
+
+<br>
+
+<b>Universidad Nacional de Colombia</b>
+
+<br>
+
+<sub>Data Science • Machine Learning • Big Data</sub>
+
+</td>
+
+<td align="center" width="30%">
+
+<img src="images.jpg" width="110" alt="TripleTen">
+
+<br>
+
+<b>TripleTen</b>
+
+<br>
+
+<sub>Cybersecurity Training</sub>
+
+</td>
+
+<td align="center" width="30%">
+
+<img src="images.png" width="110" alt="Udemy">
+
+<br>
+
+<b>Udemy</b>
+
+<br>
+
+<sub>Professional Development</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
