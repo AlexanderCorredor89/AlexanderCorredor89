@@ -125,7 +125,7 @@ Currently developing practical experience with:
 <tr>
 <td align="center" width="40%">
 
-<img src="universidad-nacional-de-colombia-logo-png_seeklogo-145761.png" width="200" alt="Universidad Nacional de Colombia">
+<img src="escudo_unal_2015-01.jpg" width="200" alt="Universidad Nacional de Colombia">
 
 <br>
 
